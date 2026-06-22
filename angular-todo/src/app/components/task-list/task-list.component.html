@@ -1,0 +1,7 @@
+<div *ngFor="
+    let task of tasks;
+    trackBy: trackByTaskId
+  ">
+    <app-task-item [task]="task" (taskUpdated)="taskUpdated.emit($event)" (taskDeleted)="taskDeleted.emit($event)">
+    </app-task-item>
+</div>

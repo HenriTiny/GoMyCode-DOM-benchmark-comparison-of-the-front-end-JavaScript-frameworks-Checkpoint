@@ -1,0 +1,27 @@
+REACT
+Initial Render (100 tasks): 42.00 ms
+Initial Render (500 tasks): 110.00 ms
+Initial Render (1000 tasks): 155.00 ms
+Update 50 Tasks: 29.00 ms
+Delete 50 Tasks: 29.00 ms
+
+Angular
+Initial Render (100 tasks): 45.00 ms
+Initial Render (500 tasks): 116.00 ms
+Initial Render (1000 tasks): 120.00 ms
+Update 50 Tasks: 13.00 ms
+Delete 50 Tasks: 14.00 ms
+
+Vue
+Initial Render (100 tasks): 22.00 ms
+Initial Render (500 tasks): 68.00 ms
+Initial Render (1000 tasks): 138.00 ms
+Update 50 Tasks: 9.00 ms
+Delete 50 Tasks: 4.00 ms
+
+Svelte
+Initial Render (100 tasks): 26.00 ms
+Initial Render (500 tasks): 97.00 ms
+Initial Render (1000 tasks): 168.00 ms
+Update 50 Tasks: 8.00 ms
+Delete 50 Tasks: 11.00 ms

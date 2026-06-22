@@ -1,0 +1,13 @@
+<div>
+    <input [(ngModel)]="taskName" placeholder="Task name" />
+
+    <select [(ngModel)]="priority">
+        <option>High</option>
+        <option>Medium</option>
+        <option>Low</option>
+    </select>
+
+    <button (click)="addTask()">
+        Add Task
+    </button>
+</div>

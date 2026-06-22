@@ -1,0 +1,31 @@
+<div class="task">
+    <div *ngIf="!editing">
+        <strong>{{ task.name }}</strong>
+
+        <p>
+            Priority: {{ task.priority }}
+        </p>
+
+        <button (click)="startEdit()">
+            Edit
+        </button>
+
+        <button (click)="taskDeleted.emit(task.id)">
+            Delete
+        </button>
+    </div>
+
+    <div *ngIf="editing">
+        <input [(ngModel)]="name" />
+
+        <select [(ngModel)]="priority">
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+        </select>
+
+        <button (click)="save()">
+            Save
+        </button>
+    </div>
+</div>

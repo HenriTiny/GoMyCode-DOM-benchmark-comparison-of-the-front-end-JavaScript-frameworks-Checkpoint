@@ -1,0 +1,35 @@
+<h1>Angular To-Do Benchmark</h1>
+
+<h3>Total Tasks: {{ tasks.length }}</h3>
+
+<div class="toolbar">
+  <button (click)="loadTasks(100)">
+    Load 100 Tasks
+  </button>
+
+  <button (click)="loadTasks(500)">
+    Load 500 Tasks
+  </button>
+
+  <button (click)="loadTasks(1000)">
+    Load 1000 Tasks
+  </button>
+
+  <button (click)="update50Tasks()">
+    Update First 50 Tasks
+  </button>
+
+  <button (click)="delete50Tasks()">
+    Delete First 50 Tasks
+  </button>
+</div>
+
+<app-task-form (taskAdded)="addTask($event)">
+</app-task-form>
+
+<app-task-list [tasks]="tasks" (taskUpdated)="updateTask(
+      $event.id,
+      $event.name,
+      $event.priority
+  )" (taskDeleted)="deleteTask($event)">
+</app-task-list>
